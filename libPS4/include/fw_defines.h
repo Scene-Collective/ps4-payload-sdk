@@ -80,6 +80,7 @@
 #define K1400_XFAST_SYSCALL        0x000001C0
 #define K1402_XFAST_SYSCALL        0x000001C0
 #define K1404_XFAST_SYSCALL        0x000001C0
+#define K1405_XFAST_SYSCALL        0x000001C0
 
 // Used in every payload that uses jailbreak();
 #define K300_PRISON_0              0x0
@@ -156,6 +157,7 @@
 #define K1400_PRISON_0             0x0111FA18
 #define K1402_PRISON_0             0x0111FA18
 #define K1404_PRISON_0             0x0111FA18
+#define K1405_PRISON_0             0x0111FA18
 
 // Used in every payload that uses jailbreak();
 #define K300_ROOTVNODE             0x0
@@ -232,6 +234,7 @@
 #define K1400_ROOTVNODE            0x02136E90
 #define K1402_ROOTVNODE            0x02136E90
 #define K1404_ROOTVNODE            0x02136E90
+#define K1405_ROOTVNODE            0x02136E90
 
 // Used in Kernel Dumper
 #define K300_COPYOUT               0x0
@@ -308,6 +311,7 @@
 #define K1400_COPYOUT              0x002BD950
 #define K1402_COPYOUT              0x002BDC50
 #define K1404_COPYOUT              0x002BDBC0
+#define K1405_COPYOUT              0x002BE3B0
 
 // Used in Dumper, FTP, and Module Dumper
 #define K300_MMAP_SELF_1           0x0
@@ -384,6 +388,7 @@
 #define K1400_MMAP_SELF_1          0x003B38A0
 #define K1402_MMAP_SELF_1          0x003B3C10
 #define K1404_MMAP_SELF_1          0x003B3B80
+#define K1405_MMAP_SELF_1          0x003B46B0
 
 // Used in Dumper, FTP, and Module Dumper
 #define K300_MMAP_SELF_2           0x0
@@ -460,6 +465,7 @@
 #define K1400_MMAP_SELF_2          0x003B38C0
 #define K1402_MMAP_SELF_2          0x003B3C30
 #define K1404_MMAP_SELF_2          0x003B3BA0
+#define K1405_MMAP_SELF_2          0x003B46D0
 
 // Used in Module Dumper, App Dumper, and FTP
 #define K300_MMAP_SELF_3           0x0
@@ -536,6 +542,7 @@
 #define K1400_MMAP_SELF_3          0x001FC801
 #define K1402_MMAP_SELF_3          0x001FCC01
 #define K1404_MMAP_SELF_3          0x001FCB71
+#define K1405_MMAP_SELF_3          0x001FD361
 
 // Used in Disable ASLR
 // May also require changes to the `kpayload_aslr` function in `payload_utils.c`
@@ -613,6 +620,7 @@
 #define K1400_DISABLE_ASLR         0x004787B4
 #define K1402_DISABLE_ASLR         0x00478B94
 #define K1404_DISABLE_ASLR         0x00478B04
+#define K1405_DISABLE_ASLR         0x00479D54
 
 // Used in Enable Browser
 #define K300_REG_MGR_SET_INT       0x0
@@ -689,6 +697,7 @@
 #define K1400_REG_MGR_SET_INT      0x004E8F70
 #define K1402_REG_MGR_SET_INT      0x004E9360
 #define K1404_REG_MGR_SET_INT      0x004E92D0
+#define K1405_REG_MGR_SET_INT      0x004EA520
 
 // Used in Kernel Clock
 #define K300_SET_TIME              0x0
@@ -765,6 +774,7 @@
 #define K1400_SET_TIME             0x006354E0 // Needs Verified
 #define K1402_SET_TIME             0x00635960 // Needs Verified
 #define K1404_SET_TIME             0x00635920 // Needs Verified
+#define K1405_SET_TIME             0x00636B80 // Needs Verified
 
 // Used in Kernel Clock
 #define K300_CLEAR_TIME_DIFFERENCE  0x00000000 // Needs Verified
@@ -841,6 +851,7 @@
 #define K1400_CLEAR_TIME_DIFFERENCE 0x006349C0
 #define K1402_CLEAR_TIME_DIFFERENCE 0x00634E40
 #define K1404_CLEAR_TIME_DIFFERENCE 0x00634E00
+#define K1405_CLEAR_TIME_DIFFERENCE 0x00636060
 
 // Used in ToDex
 #define K300_TARGET_ID             0x0
@@ -917,6 +928,7 @@
 #define K1400_TARGET_ID            0x021CC60D
 #define K1402_TARGET_ID            0x021CC60D
 #define K1404_TARGET_ID            0x021CC60D
+#define K1405_TARGET_ID            0x021CC60D
 
 // Used in Perm UART
 #define K300_ICC_NVS_WRITE         0x0
@@ -993,6 +1005,7 @@
 #define K1400_ICC_NVS_WRITE        0x000A5A10
 #define K1402_ICC_NVS_WRITE        0x000A5A10
 #define K1404_ICC_NVS_WRITE        0x000A5A10
+#define K1405_ICC_NVS_WRITE        0x000A5D90
 
 #define K300_NPDRM_OPEN            0x0
 #define K310_NPDRM_OPEN            0x0
@@ -1068,6 +1081,7 @@
 #define K1400_NPDRM_OPEN           0x0064E1C0
 #define K1402_NPDRM_OPEN           0x0064E640
 #define K1404_NPDRM_OPEN           0x0064E600
+#define K1405_NPDRM_OPEN           0x0064F860
 
 #define K300_NPDRM_CLOSE           0x0
 #define K310_NPDRM_CLOSE           0x0
@@ -1143,6 +1157,7 @@
 #define K1400_NPDRM_CLOSE          0x0064E1E0
 #define K1402_NPDRM_CLOSE          0x0064E660
 #define K1404_NPDRM_CLOSE          0x0064E620
+#define K1405_NPDRM_CLOSE          0x0064F880
 
 #define K300_NPDRM_IOCTL           0x0
 #define K310_NPDRM_IOCTL           0x0
@@ -1218,6 +1233,7 @@
 #define K1400_NPDRM_IOCTL          0x0064E237
 #define K1402_NPDRM_IOCTL          0x0064E6B7
 #define K1404_NPDRM_IOCTL          0x0064E677
+#define K1405_NPDRM_IOCTL          0x0064F8D7
 
 #define K300_NO_BD_PATCH  0x0
 #define K310_NO_BD_PATCH  0x0
@@ -1293,6 +1309,7 @@
 #define K1400_NO_BD_PATCH 0x001D6143
 #define K1402_NO_BD_PATCH 0x001D63C3
 #define K1404_NO_BD_PATCH 0x001D6333
+#define K1405_NO_BD_PATCH 0x001D6953
 
 // clang-format on
 
